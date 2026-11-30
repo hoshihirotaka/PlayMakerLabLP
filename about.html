@@ -98,6 +98,9 @@
       .about-visual .school-map li + li::before { content: ''; position: absolute; left: -18px; top: calc(50% - 4px); width: 8px; height: 8px; border-top: 2px solid #698995; border-right: 2px solid #698995; transform: rotate(45deg); }
       .about-visual .school-story svg, .about-visual .school-map svg { flex: 0 0 28px; width: 28px; height: 28px; color: #367587; }
       .about-visual .school-note { margin: 10px 0; font-size: .9rem; line-height: 1.7; }
+      .about-visual .school-cheer { margin: 14px 0; padding: 14px 16px; border-radius: 12px; background: #f7f9fb; border: 1px solid #e3e9ee; }
+      .about-visual .school-cheer-title { margin: 0 0 8px; font-weight: 700; color: #163c55; }
+      .about-visual .school-cheer ul { margin: 0; padding-left: 1.2em; line-height: 1.8; }
       .about-visual .school-contact { line-height: 1.7; margin: 16px 0 10px; }
       .about-visual .school-line { text-align: center; margin: 10px 0 16px; }
       .about-visual .school-detail { border: 1px solid #d7e2e8; border-radius: 12px; margin: 10px 0; overflow: hidden; }
@@ -154,6 +157,18 @@
               <li><svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 23v-3a10 10 0 1110 0v3zM11 27h10M14 30h4M16 8v7M12 12l4 3 4-3"/></svg><span>好き・得意が見えてくる</span></li>
             </ol>
             <p class="school-note">企画・デザイン・音楽・プログラミング。<br />ゲーム制作には、いろいろな入口があります。</p>
+            <!-- 応援のリスト（2026-12-01 追加）。出口（就職・学ぶ・趣味・ただ作る）を教室が決めない形。
+                 「子供たちからヒットメーカーに」（理念＝教室の願い）とは別物（来る人の思い）。
+                 Doorkeeperトップの「ブロマスゲームラボについて」と同じ文（→ 決定ログ 2026-11-24）。 -->
+            <div class="school-cheer">
+              <p class="school-cheer-title">こんなことを思っているお子さん・保護者の方を応援します</p>
+              <ul>
+                <li>ゲームを作る仕事に就きたい</li>
+                <li>ゲームの作り方を、ちゃんと学んでみたい</li>
+                <li>趣味で、好きなものを作ってみたい</li>
+                <li>とにかく、何か作ってみたい</li>
+              </ul>
+            </div>
             <p class="about-support">文法よりも、企画と設計を主役に。AIや大人の協力で時間を解放し、作りたいものを形にしていきます。</p>
             <p class="school-contact">気になることがあれば、気軽にご相談ください。</p>
             <p class="school-line"><a class="line-btn" href="https://lin.ee/RkQ2pUy"><img src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png" alt="友だち追加" height="36" width="116" loading="lazy" /></a></p>
@@ -265,9 +280,7 @@
               <span class="chip">親子参加OK</span>
             </div>
             <div class="cta-row">
-              <span class="cta outline disabled" aria-disabled="true">💬 無料相談<span class="cta-soon">準備中</span></span>
-              <span class="cta outline disabled" aria-disabled="true">💻 オンライン<span class="cta-soon">準備中</span></span>
-              <span class="cta outline disabled" aria-disabled="true">🏠 対面（講師宅）<span class="cta-soon">準備中</span></span>
+              <a class="cta outline" href="plans.html#plan-personal-title">💬 個別プラン（オンライン・対面（講師宅））について</a>
             </div>
           </div>
         </div>
