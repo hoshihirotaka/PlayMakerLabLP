@@ -118,6 +118,7 @@ https://hoshihirotaka.github.io/PlayMakerLabLP/plans.html?utm_source=note&utm_me
 <!--
 運用メモ（noteには貼らない）
 
+- ✅ **2026-12-01 公開済み**（本人）：https://note.com/shgame/n/nabcc5b07c1d7 。編集画面 https://editor.note.com/notes/nabcc5b07c1d7/edit/ 。題名・本文はエージェントが下書きに流し込み、見出し画像・偽のエラー画面の画像（11/8 12:44 の星さんのMacの画面。会話の記録から取り出した）・目次・公開は本人
 - 2026-12-01 書き直し（本人「別のskillで作ろうとしたら内容が薄くなってしまった」）。前の版（ChatGPT広告を3日でやめた・教材の受け渡し・事務）は git の履歴（6888afb）にある
 - 元ネタは curriculum `運営/決定ログ.md` の11月の項目：
   - 偽のエラー画面：`授業中に偽のエラー画面（ウイルス）が出た`（11/8）と `実物で原因を確かめた：マップの中の Runtime`（11/9）。「AIもあるから厳格に」は本人の言葉（11/8）。払い戻しも同じ項目
