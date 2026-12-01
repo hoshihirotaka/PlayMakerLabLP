@@ -2,6 +2,7 @@
 
 - 対象記事: [note-monthly-2026-11.md](../note/note-monthly-2026-11.md)
 - 記事URL: https://note.com/shgame/n/nabcc5b07c1d7 （2026-12-01 公開。投稿本文には貼らない）
+- ✅ **2026-12-01 投稿済み**（本人）
 - 型：[SNS-GUIDE.md](../../04_共通/SNS-GUIDE.md)「noteを紹介するときの型」（2026-10-13）＝**リンクは貼らない・冒頭に名前・noteの題名をそのまま**
 
 ---
