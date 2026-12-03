@@ -124,7 +124,7 @@
         (ev.trialPrice ? '<p class="visit-small">9月までのお試し価格です。</p>' : '') +
         (cApply ? '<a class="event-apply" href="' + esc(cApply) + '" target="_blank" rel="noreferrer">' +
           (audience ? 'この日の講座を選んで申し込む' : 'この日の時間を選んで申し込む') + '</a>' :
-          '<p class="event-apply--soon">申込受付準備中</p>') + '</article>';
+          '<p class="event-apply event-apply--soon">申込受付準備中</p>') + '</article>';
     }
     var timetableRows = slotsFor(ev).map(function (t) {
       // 上と同じ理由でバッジは ev.trialPrice のときだけ（2026-09-08）
