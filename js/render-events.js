@@ -107,7 +107,7 @@
         return '<div class="visit-slot"><h4>' + esc(title) + '</h4>' +
           '<p class="visit-slot-time">' + esc(t.time) + '</p>' +
           (t.description ? '<p>' + esc(t.description) + '</p>' : '') +
-          '<p class="visit-slot-price">' + (t.audience ? 'PC持参 ' : '') + esc(cost) + '</p>' +
+          '<p class="visit-slot-price">' + (t.audience ? esc(t.bringLabel || 'PC持参') + ' ' : '') + esc(cost) + '</p>' +
           // 別申込の枠（DreamCoreなど）は、枠に doorkeeperUrl があればその枠だけの申込リンクを出す（2026-09-19）。
           // URLが無いあいだは案内文だけ。回の申込ボタン（Roblox側）とは別物。
           (t.separateBooking ? '<p class="visit-small">この体験はRobloxとは別のお申し込みです。</p>' +
