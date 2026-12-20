@@ -3,6 +3,7 @@
 > Robloxの流行（ジャンル・メカニクス）の月1note。**3本目**。2026-12-21 下書き。
 > 元の調べ：PRIVATE `~/curriculum/運営/Robloxの流行/2026-12-21.md`（手順は同じフォルダの README.md）
 > 雛形：`note-roblox-trend-2026-12.md`
+> **2026-12-21 入稿（エージェント・Claude in Chrome）**：https://editor.note.com/notes/n938058f8e8d5/edit/ 。見出し画像（Canva）・URLのカード化・公開は本人。✅ **2026-12-21 公開済み（本人）**
 > ⚠️ **公開前に本人が見る。**ゲームのリンクは張らない・他サイトの表や画像を使わない・個別のゲームを勧めない
 
 ---
@@ -71,17 +72,25 @@ Robloxの公式ランキング（チャート）の、次の3つの棚を見て�
 
 **1月10日（日）路地裏ガレージマーケット（南与野）**
 
-- 11:00　AIでゲームを作る体験
-  https://gameschool.doorkeeper.jp/events/200815
-- 12:00 ／ 14:20　ロブロックス教室「初夢の迷路」
-  https://gameschool.doorkeeper.jp/events/200816
-- 16:00　大人向けAI講座「Muse入門：AIエージェントを使いこなそう」
-  https://gameschool.doorkeeper.jp/events/200817
+11:00　AIでゲームを作る体験
+
+https://gameschool.doorkeeper.jp/events/200815
+
+12:00 ／ 14:20　ロブロックス教室「初夢の迷路」
+
+https://gameschool.doorkeeper.jp/events/200816
+
+16:00　大人向けAI講座「Muse入門：AIエージェントを使いこなそう」
+
+https://gameschool.doorkeeper.jp/events/200817
+
 
 **1月31日（日）オンヴォサロン浦和（浦和駅から徒歩8分）**
 
-- 14:20　ロブロックス教室「初夢の迷路」（1月10日と同じ内容）
-  https://gameschool.doorkeeper.jp/events/200818
+14:20　ロブロックス教室「初夢の迷路」（1月10日と同じ内容）
+
+https://gameschool.doorkeeper.jp/events/200818
+
 
 各回の時間割・参加費は公式サイトにまとめています。
 
@@ -105,4 +114,5 @@ https://hoshihirotaka.github.io/PlayMakerLabLP/schedule.html?utm_source=note&utm
 - 11/27に決めたときは「ラグドール → 相撲などを経て初夢の迷路」だった（11/20の調べ）。noteでは決めた順番ではなく、**今月のランキングと照らした形**で書いた
 - 時間・URLは `events/2027-01-10.js`・`events/2027-01-31.js` に合わせた。参加費は書いていない（サイトに寄せる）
 - タグは12月から #大宮 を外した（1月は大宮の回がない）
+- **開催の段はURLを単独の段落にした**（箇条書きの中のURLはカードにできないため・NOTE-EDITOR-AUTOMATION.md）
 - 出す日：できるだけ早く（1/10の募集はもう始まっている）。公式LINEの1月の案内（12/18）と募集DMはもう出ているので、noteは**1/10の申込の後押し**になる
