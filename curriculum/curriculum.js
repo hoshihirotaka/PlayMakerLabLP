@@ -1,7 +1,7 @@
 window.CURRICULUM = {
   "meta": {
-    "generatedAt": "2026-11-20",
-    "sourceRepo": "LP編集（教材リポ E0-06〜09 の体験会、M1-05・M1-53 を準備中で取り込み）",
+    "generatedAt": "2026-12-21",
+    "sourceRepo": "LP編集（教材リポ E0-06〜10 の体験会、M1-05・M1-53 を準備中で取り込み）",
     "note": "このファイルはLPが編集する公開カタログ（source of truth）。教材リポジトリの curriculum-for-lp.md を元に、status・命名・タグ・公開可否はLPが確定する。掲載外の教材（PC基礎・公開とKPI・ボードゲーム）は科目タブに馴染まないため現状は非掲載。UEFNはEpic製ツールだが当面Roblox枠に置き表示名で明示。アバターモーション体験（E0-05）は体験用。既存のアバター変身（roblox-avatar・準備中）とは別教材。"
   },
   "materials": [
@@ -113,6 +113,17 @@ window.CURRICULUM = {
       "sessions": 1,
       "summary": "空飛ぶソリで、自分の冬の町を空から見る。",
       "detail": "車やジープでジャンプ台を跳び、空飛ぶソリで空へ。地形で雪の山や池を作り、AIで作った家や木を置いて、空から見てきれいな冬の町を作ります。",
+      "status": "published"
+    },
+    {
+      "id": "roblox-hatsuyume-maze",
+      "name": "初夢の迷路体験",
+      "subject": "Roblox",
+      "tags": ["体験用", "クリエイティブ"],
+      "icon": "🎍",
+      "sessions": 1,
+      "summary": "だるまさんに見つからないように、迷路を抜けて寝直す。",
+      "detail": "紙に迷路を描いてから、Roblox Studioで壁を並べて組み立てます。だるまさん・イス・ベッドをどこに置くかで、逃げやすさが変わる。遊ぶ人がドキドキして、でもクリアできる迷路を作ります。ルールはだるまさんがころんだ。",
       "status": "published"
     },
     {
