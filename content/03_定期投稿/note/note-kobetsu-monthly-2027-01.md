@@ -93,6 +93,8 @@ https://hoshihirotaka.github.io/PlayMakerLabLP/schedule.html?utm_source=note&utm
 
 メモ:
 
+- ✅ **2026-12-24 公開済み**（本人）：https://note.com/shgame/n/n47ac5b7f30be 。見出し画像はCanva「ブロマスnote」1ページ目
+
 - **2026-12-21 本人**：個別プランはこれまで公に伝えてこなかったので、**月額制の前に、個別プランそのものの説明から始める**（初版は月額制のお知らせが先だった）
 - **2026-12-21 本人**：月額の料金は、モニターが終わるので **noteでもそれ以外でも書いてよい**。伝える順番は実際の集客の流れに合わせる（note・Instagram・Doorkeeperの募集DM **12/24** → 公式LINE **12/25 18:00**）
 - ~~**online-home.html のURLを載せる**（12/21 本人。同じ日にレッスンの予約カレンダーを外し、無料相談のカレンダーだけにした。noindexはそのまま）~~
