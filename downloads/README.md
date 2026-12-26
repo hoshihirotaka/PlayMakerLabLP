@@ -14,6 +14,7 @@ https://hoshihirotaka.github.io/PlayMakerLabLP/downloads/{ファイル名}
 | ファイル | 内容 | 公開URL |
 |---|---|---|
 | `roblox-obby-quest.pdf` | Robloxアスレチック制作の攻略ガイド（15ページ） | [/downloads/roblox-obby-quest.pdf](https://hoshihirotaka.github.io/PlayMakerLabLP/downloads/roblox-obby-quest.pdf) |
+| `game_planning_sheet.html` | ゲーム企画シート（ブラウザで記入し、AIに渡すテキストをコピーできる） | [/downloads/game_planning_sheet.html](https://hoshihirotaka.github.io/PlayMakerLabLP/downloads/game_planning_sheet.html) |
 
 ### roblox-obby-quest.pdf について
 
@@ -21,6 +22,11 @@ https://hoshihirotaka.github.io/PlayMakerLabLP/downloads/{ファイル名}
 - NotebookLMのスライド生成で再構成したもの。教材のスクリーンショットを取り込んだうえで、3Dギズモの対比図やつまずきポイントの注意ボックスを追加した構成になっている
 - 全ページの左下に「ブロマスゲームラボ／サイトURL」のフッターを追加済み（転送された先でも出所が分かるようにするため）
 - 元データ（17.3MB）は各ページがPNGで重かったため、JPEG再エンコードで2.5MBに圧縮している。画質の劣化はほぼない
+
+### game_planning_sheet.html について
+
+- `htmlgame` リポジトリから移したもの（2026-12-26）。`htmlgame` は作ったゲームの公開専用にする
+- 旧URL: `https://hoshihirotaka.github.io/htmlgame/game_planning_sheet.html`
 
 ## ファイルを追加するときのルール
 
