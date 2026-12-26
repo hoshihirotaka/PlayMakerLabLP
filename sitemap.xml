@@ -5,8 +5,9 @@
   ・載せるのは「検索から直接来てほしい行き先」だけ。
   ・/index.html は載せない。canonical が / を指しているため、
     両方載せると同じ内容の別ページとして扱われる。
-  ・online-home.html は載せない。個別プランの限定公開テスト用で、
-    意図的に noindex,follow にしてある。テストが済むまでこのまま。
+  ・online-home.html は載せない。個別プランのページで、2026-12-24 から
+    Instagram・公式LINE・募集DMでは案内しているが、意図的に noindex,follow のまま
+    （検索から直接来て無料相談を飛ばされないため。AGENTS.md）。
   ・game/*.html は載せない。index.html の #play に iframe で
     埋め込んでいる部品であり、単独の行き先ではない。
   ・lastmod は git の最終更新日に合わせる。ページを直したら一緒に更新する。
